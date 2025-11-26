@@ -4,13 +4,13 @@
   imports = [ 
 
     "${modulesPath}/virtualisation/amazon-image.nix"
-    ../../disko-config.nix
+    ./disko-config.nix
   
   ];
   
   ec2.efi = true;
 
-  networking.hostName = "wpbox-x86_64";
+  networking.hostName = "vaultbox-x86_64";
   time.timeZone = "Europe/Amsterdam";
 
   # Root user con password vuota (può loggare dalla console)
@@ -23,7 +23,7 @@
     isNormalUser = true;
     description = "Admin";
     extraGroups = [ "wheel" ];
-    openssh.authorizedKeys.keys = [ "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE3Ozoyo+Eday4ke3ddwv+CqXRh+ib3HE4CGKqNO1U5U" ];
+    openssh.authorizedKeys.keys = [ "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOsM1MtOMasHl9p6MJ9ABvHThoaYzLCJlP5VjyA81f9/" ];
   };
 
   # IMPORTANTE: sudo senza password per wheel

@@ -12,8 +12,8 @@ let
   };
 in {
   nixosConfigurations = {
-    aarch64-linux = mkNode "aarch64-linux" ./aarch64-linux/configuration.nix;
-    x86_64-linux = mkNode "x86_64-linux" ./x86_64-linux/configuration.nix;
+    aarch64-linux = mkNode "ec2-aarch64" ./ec2-aarch64/configuration.nix;
+    x86_64-linux = mkNode "ec2-x86_64" ./ec2-x86_64/configuration.nix;
     devm = mkNode "aarch64-linux" ./devm/configuration.nix;
   };
 }

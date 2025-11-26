@@ -38,19 +38,19 @@
         };
       };
 
-      # --- DISCO 2: DATA WORDPRESS
+      # --- DISCO 2: DATA VaultBox
       data = {
         type = "disk";
         device = "/dev/nvme1n1";
         content = {
           type = "gpt";
           partitions = {
-            wordpress_data = {
+            vaultbox_data = {
               size = "100%";
               content = {
                 type = "filesystem";
                 format = "ext4";
-                mountpoint = "/var/lib/wordpress";
+                mountpoint = null;
                 extraArgs = [ "-L" "data" ];
               };
             };
